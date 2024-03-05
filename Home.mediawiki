@@ -6,7 +6,7 @@ The [https://www.nuand.com/product/bladerf-xa4/ bladeRF 2.0 micro xA4] is a [htt
 
 In order to use the BladeRF, you will first need to install its drivers along with its command line interface, [https://github.com/Nuand/bladeRF/wiki/bladeRF-CLI-Tips-and-Tricks bladeRF-cli].
 ;Your BladeRF kit contains the following 
-[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/bladerf-1.png|thumb|width=300px]]
+[[https://github.com/samhy99/COM-304-BladeRF/blob/main/img/bladerf-1.png|thumb|width=300px]]
 :1x BladeRF 2.0 micro xA4
 :1x USB 3.0 cable 
 :2x  700MHz to 2600MHz antennas
