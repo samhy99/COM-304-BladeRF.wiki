@@ -6,7 +6,7 @@ The [https://www.nuand.com/product/bladerf-xa4/ bladeRF 2.0 micro xA4] is a [htt
 
 In order to use the BladeRF, you will first need to install its drivers along with its command line interface, [https://github.com/Nuand/bladeRF/wiki/bladeRF-CLI-Tips-and-Tricks bladeRF-cli].
 ;Your BladeRF kit contains the following 
-[[https://github.com/vladdancau/commsproject/blob/main/img/bladerf-1.png|thumb|width=300px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/bladerf-1.png|thumb|width=300px]]
 :1x BladeRF 2.0 micro xA4
 :1x USB 3.0 cable 
 :2x  700MHz to 2600MHz antennas
@@ -15,20 +15,20 @@ In order to use the BladeRF, you will first need to install its drivers along wi
 ''This process takes approximately 10 minutes''
 * Plug-in the bladeRF into any USB 3.0 port of your computer (shall be so during the whole installation process)
 * Download and run the latest [https://nuand.com/windows_installers/bladeRF-win-installer-latest.exe bladeRF Windows drivers installer]
-[[https://github.com/vladdancau/commsproject/blob/main/img/bladerf-windows-1.jpg|width=300px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/bladerf-windows-1.jpg|width=300px]]
 * Check the '''Install the LibUSB (WinUSB) driver''' option is selected then click on '''Next >'''
-[[https://github.com/vladdancau/commsproject/blob/main/img/bladerf-windows-2.png|width=300px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/bladerf-windows-2.png|width=300px]]
 * Select the '''Upgrade your bladeRF to v2.X.X (latest version)''' option then click on '''Next >'''
-[[https://github.com/vladdancau/commsproject/blob/main/img/bladerf-windows-3.png|width=300px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/bladerf-windows-3.png|width=300px]]
 * After a command prompt window pops-up, '''press any key when asked'''
-[[https://github.com/vladdancau/commsproject/blob/main/img/bladerf-windows-4.png|width=300px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/bladerf-windows-4.png|width=300px]]
 * Select the '''Add 64-bit bladeRF to your system PATH''' option then click on '''Next >'''
-[[https://github.com/vladdancau/commsproject/blob/main/img/bladerf-windows-5.png|width=300px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/bladerf-windows-5.png|width=300px]]
 
 Now it is time to test that the bladeRF driver has been successfully installed.
 * Open the '''bladeRF CLI''' from the Windows Start Menu and type <code>print hardware</code>
 * If the whole process has been completed successfully, you shall obtain a similar output to the one shown in the picture below
-[[https://github.com/vladdancau/commsproject/blob/main/img/bladerf-windows-6.png|width=300px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/bladerf-windows-6.png|width=300px]]
 
 === Installing the bladeRF Drivers on macOS (Intel & ARM architectures) ===
 ''This process takes approximately 5 minutes''
@@ -44,7 +44,7 @@ Now it is time to test that the bladeRF driver has been successfully installed.
 * Now, connect your bladeRF to any '''USB 3.0''' port on your computer (beware of using an USB 2.0 adapter, USB 3.0 connectors shall have a blue end)
 * In a '''Terminal''' window, type <code>bladeRF-cli -i</code>; this opens an interactive session on the <code>bladeRF-cli</code> utility
 * Then, in the <code>bladeRF-cli</code>, type <code>print hardware</code> command; you should obtain a similar output as below
-[[https://github.com/vladdancau/commsproject/blob/main/img/bladerf-macos-1.png|width=300px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/bladerf-macos-1.png|width=300px]]
 
 === Installing the bladeRF Drivers on Ubuntu (20.04 & later) ===
 ''This process takes approximately 10 minutes''
@@ -56,7 +56,7 @@ Now it is time to test that the bladeRF driver has been successfully installed.
 * Plug-in the bladeRF into your computer
 * Now that the previous packages are installed, open a '''Terminal''' window and type <code>bladeRF-cli -i</code>; you have entered the '''bladeRF-cli''' utility's interactive mode
 * Then, type <code>print hardware</code>; the installation has successfully completed if you obtain a similar output as in picture below
-[[https://github.com/vladdancau/commsproject/blob/main/img/bladerf-ubuntu.png|width=300px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/bladerf-ubuntu.png|width=300px]]
 
 === Installing the bladeRF Drivers on Other Linux Distributions (RHEL, CentOS, Fedora, ...) ===
 * Please refer to [https://github.com/Nuand/bladeRF/wiki/Getting-Started%3A-Linux#user-content-Redhatbased_distros_eg_Fedora_CentOS the official bladeRF documentation] or ask a T/A or S/A for help.
@@ -71,7 +71,7 @@ For more information, please refer to the very informative [https://wiki.gnuradi
 ''This process takes approximately 15 minutes''
 * '''Download''' and '''Run''' the [https://github.com/ryanvolz/radioconda/releases/download/2023.07.26/radioconda-2023.07.26-Windows-x86_64.exe Radioconda installer]
 * You should ignore the security warning that pops-up and click on '''Run anyway'''
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnuradio-windows.png|width=300px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnuradio-windows.png|width=300px]]
 * Next, there is no need to customize any option, just follow the steps of the installer until it finishes.
 
 === Installing GNU Radio on macOS (Intel & ARM architectures) ===
@@ -79,17 +79,17 @@ For more information, please refer to the very informative [https://wiki.gnuradi
 * For Intel-based MacBooks
 ** '''Download''' and '''Run''' the [https://github.com/ryanvolz/radioconda/releases/download/2023.07.26/radioconda-2023.07.26-MacOSX-x86_64.pkg Radioconda installer]
 ** A security warning shall pop-up
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnuradio-macos-1.png|width=300px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnuradio-macos-1.png|width=300px]]
 ** Now, open the '''System Settings''' then go to the '''Privacy and Security''' section and click on '''Open Anyway''', as shown below
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnuradio-macos-2.png|width=300px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnuradio-macos-2.png|width=300px]]
 ** Once the installation process is done, open a '''Terminal''' window and type <code>conda activate</code> and then <code>gnuradio-companion</code>; this is the command to launch the GUI of GNU Radio
 
 * For ARM-based MacBooks
 ** '''Download''' and '''Run''' the [https://github.com/ryanvolz/radioconda/releases/download/2023.07.26/radioconda-2023.07.26-MacOSX-arm64.pkg Radioconda installer]
 ** A security warning shall pop-up
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnuradio-macos-1.png|width=300px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnuradio-macos-1.png|width=300px]]
 ** Now, open the '''System Settings''' then go to the '''Privacy and Security''' section and click on '''Open Anyway''', as shown below
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnuradio-macos-2.png|width=300px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnuradio-macos-2.png|width=300px]]
 ** Once the installation process is done, open a '''Terminal''' window and type <code>conda activate</code> and then <code>gnuradio-companion</code>; this is the command to launch the GUI of GNU Radio
 
 === Installing GNU Radio on Ubuntu (20.04 & later) ===
@@ -126,29 +126,29 @@ For more information, please refer to the very informative [https://wiki.gnuradi
 [https://cdn.jwplayer.com/previews/NUXSXxJn-QCaC5n2K Video Tutorial]
 
 * First, let's open GNU Radio; as before, and depending on your OS, open the GNU Radio Companion and create a new file
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnu-tut-1.png|width=800px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnu-tut-1.png|width=800px]]
 * Then, double-click on the '''Option''' global variable and give our ''flow chart'' a nice name
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnu-tut-2.png|width=800px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnu-tut-2.png|width=800px]]
 * Save it in our working directory: the '''Git repository''' of the '''COM-304 course'''
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnu-tut-3.png|width=800px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnu-tut-3.png|width=800px]]
 * Like you can see on your flow chart, GNU Radio automatically creates a variable named '''samp_rate''': this is the sampling rate of our '''bladeRF source'''; but be careful, the bladeRF offers us an '''extremely wide frequency range (47MHz to 6GHz)''', but a '''limited sampling rate of 61.44Mhz'''. Thus, in order to reconstruct digitally (without aliasing and information loss), we need to satisfy the '''Nyquist criterion''' which states that for a signal of frequency f, our sampling rate shall be at least the double of f.
 Thus, how can we properly reconstruct signals with a sampling rate of 61MHz?
 The solution that most software-defined radios on the market adopt is called '''IF-sampling''', or '''intermediate-frequency sampling''' where the RF signal is shifted (by an analog multiplication with a reference signal) towards the origin of the frequency axis (in a Fourier representation). With such a system, the maximum frequency that our newly obtained signal is just the maximum bandwidth that our original signal had.
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnu-tut-4.png|width=800px]]
+[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnu-tut-4.png|width=800px]]
 * In our case, we will set a '''3.5Msps''' (3.5e6) sample rate, which is more than sufficient for this low-bandwidth example.
 * Next, from the right menu containing the GNU Radio blocks, drag and drop a '''Wav File Source''' block: this will be the source audio file that we will broadcast.
 * ''Tip: You can conveniently search blocks by opening the Find menu with control+F or command+f''
 * Once the block is inserted on the flowchart, double-click on it in order to edit its attributes, and select the '''audio1.wav''' file from our course repository.
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnu-tut-5.png|width=800px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnu-tut-5.png|width=800px]]
 * Now that you know how to add new blocks, insert the ones that are present in the following picture:
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnu-tut-6.png|width=800px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnu-tut-6.png|width=800px]]
 * By dragging and dropping links between each block, you are creating bit vector-type data links: do this for each block as pictured below
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnu-tut-7.png|width=800px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnu-tut-7.png|width=800px]]
 * Next, double-click on the '''NBFM Transmitter''' block: this is an integrated module of GNU Radio which manages the whole modulation of narrowband-FM signals. The generated FM signal has a cutoff frequency of 4.5kHz (its bandwidth) with 2.5KHz of transition width (''we will talk later about windowing, ignore this detail for now'')
 * Here, set an audio rate of <code>48000</code> Hz and a quadrature rate also of <code>48000</code> Hz; the first is the digital sample rate of our audio input stream and the later of our output stream
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnu-tut-8.png|width=800px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnu-tut-8.png|width=800px]]
 * Double-click on the '''Rational Resampler''': like its name says, it will help us approximate the output sampling rate of the FM transmitter block to the sampling rate of the IF stage of the BladeRF: thus you should set an '''interpolation rate = 100''' and a '''decimation rate = 1''' (no decimation).
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnu-tut-9.png|width=800px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnu-tut-9.png|width=800px]]
 * Finally, we have arrived at the stage where our signal chain interacts with the hardware: set the '''Device Arguments''' to <code>bladerf=0</code>, our '''Sample Rate''' to the <code>samp_rate</code> variable we've previously set-up and our '''Ch0: Frequency (Hz)''' to <code>866e6</code> (866.0 MHz)
 * '''Danger zone: you are going to broadcast this FM signal on the RF spectrum (which is a public good) managed globally, regionally, and nationally depending on the frequency and application it serves. In Switzerland, the [https://www.bakom.admin.ch/bakom/en/homepage/frequencies-and-antennas/frequency-use-with-or-without-licences.html Federal Office of Communications (BAKOM/OFCOM)] manages the allocation of the different parts of the RF spectrum; and most of it is allocated to commercial or government allocations.'''
 * '''For the sake of our course, we can use any frequency range defined by the [https://www.bakom.admin.ch/bakom/fr/page-daccueil/frequences-et-antennes/utilisation-des-frequences-avec-ou-sans-concessions/frequences-utilisables-sans-restrictions.html annex 1 of the Swiss Order on the Usage of the RF Spectrum], stating the bands we can use with no license requirements (while sticking to a precise usage guideline, effectively radiated power and bandwidth)'''
@@ -168,32 +168,32 @@ The solution that most software-defined radios on the market adopt is called '''
 | 2700.000 – 3400.000 MHz
 |}
 
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnu-tut-10.png|width=800px]] <br />
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnu-tut-10.png|width=800px]] <br />
 
 * In this second stage, we are going to program the reverse of what we just did: the FM demodulator; add the below-pictured blocks
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnu-tut-11.png|width=800px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnu-tut-11.png|width=800px]]
 * Then, connect them like before
 * Configure the '''osmocom Source''' as before
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnu-tut-12.png|width=800px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnu-tut-12.png|width=800px]]
 * Then, as shown, configure the '''Low Pass Filter''' block with the shown parameters: this element will allow us to isolate our signal of interest from the baseband noise (which is naturally present on the RF spectrum)
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnu-tut-13.png|width=800px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnu-tut-13.png|width=800px]]
 * The '''NBFM Receive''' block shall be configured exactly as its complement, '''NBFM Transmit''' 
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnu-tut-14.png|width=800px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnu-tut-14.png|width=800px]]
 * Finally, set the indicated '''sample rate of the Audio Sink block''': it is just the default speaker of our computer
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnu-tut-15.png|width=800px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnu-tut-15.png|width=800px]]
 * Once you have completed these steps, hit the play button: what do you hear?
 
 === Using a low-noise amplifier (LNA) for Rx & a power amplifier for Tx on the BladeRF ===
 In order to use an LNA for amplifying the signals you receive (Rx) and a power amplifier for the signals you want to transmit (Tx) on the bladeRF, apply the following steps:
 * Plug the '''BT-100 Power Amp''' into the '''TX1 port''' and the '''BT-200 LNA''' into the '''RX1 port''' of your BladeRF
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnu-tut-17.jpg|width=800px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnu-tut-17.jpg|width=800px]]
 * In the GNU Radio companion, for each '''osmocom Sink or Source''' that you use, you shall fill-in the following device arguments <code>bladerf=0,biastee=1</code> (space-sensitive); this enables DC power on the TX1 & RX1 SMA connectors of the BladeRF.
-[[https://github.com/vladdancau/commsproject/blob/main/img/gnu-tut-16.png|width=800px]]
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/gnu-tut-16.png|width=800px]]
 
 ==== Using a Jupyter Notebook ====
 * Open the '''simpleFmTransceiver.ipynb''' Jupyter Notebook on Visual Studio Code, and carefully select the '''Kernel''' to be '''radioconda'''. 
 * Follow the instructions on the notebook
-[[https://github.com/vladdancau/commsproject/blob/main/img/jupyter1.png|width=800px]] <ref>First attempt at using GNU Radio blocks from IPython <br />(https://joshisanerd.com/projects/sdr_snippets/gnuradio_and_ipython//0%20First%20Attempt.html)</ref>
+[[https://github.com/samhy99/COM-304-BladeRF/tree/main/img/jupyter1.png|width=800px]] <ref>First attempt at using GNU Radio blocks from IPython <br />(https://joshisanerd.com/projects/sdr_snippets/gnuradio_and_ipython//0%20First%20Attempt.html)</ref>
 <ref>The GNU Radio C++ API (https://www.gnuradio.org/doc/sphinx-v3.7.10/) </ref>
 <ref>RFSoc Book provided Jupyter Notebooks (https://github.com/strath-sdr/RFSoC-Book#software-defined-radio-with-zynq-ultrascale-rfsoc)</ref>
 <ref>Software Defined Radio with Zynq® UltraScale+ RFSoC Book (https://www.rfsocbook.com/)</ref>
